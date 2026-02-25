@@ -205,3 +205,4 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/src/Config/Files/base-anuario-de-siniestralidad-2024 (2).xlsx
+src/Config/Files/*.xlsx
