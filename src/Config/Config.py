@@ -73,3 +73,41 @@ LOG_DATE_FORMAT = "%Y-%m-%d %H:%M:%S"
 LOG_LEVEL = logging.INFO
 
 DATA_SOURCE_URL = "https://datosabiertos.bogota.gov.co/dataset/anuario-siniestralidad"
+
+# ──────────────────────────────────────────────
+# Constantes para Visualización
+# ──────────────────────────────────────────────
+MESES_ES = [
+    "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
+    "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre",
+]
+
+MESES_ABREV = [
+    "Ene", "Feb", "Mar", "Abr", "May", "Jun",
+    "Jul", "Ago", "Sep", "Oct", "Nov", "Dic",
+]
+
+DIAS_SEMANA_ORDER = [
+    "lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo",
+]
+
+EDAD_BINS = [0, 14, 17, 25, 40, 60, 120]
+EDAD_LABELS = [
+    "0-14 Niños", "15-17 Adolescentes", "18-25 Jóvenes",
+    "26-40 Adultos jóvenes", "41-60 Adultos", "60+ Adultos mayores",
+]
+
+# Mapeo de columnas Con_* a etiquetas legibles
+CON_LABELS = {
+    "Con_Bicicleta": "Bicicleta", "Con_Carga": "Carga",
+    "Con_Embriaguez": "Embriaguez", "Con_Huecos": "Huecos",
+    "Con_Menores": "Menores", "Con_Moto": "Motocicleta",
+    "Con_Peaton": "Peatón", "Con_Persona_Mayor": "Persona mayor",
+    "Con_Rutas": "Rutas", "Con_Tpi": "TPI",
+    "Con_Tpp": "TPP", "Con_Velocidad": "Velocidad",
+    "Con_Sitp": "SITP", "Con_Troncal": "Troncal",
+    "Con_Alimentador": "Alimentador", "Con_Zonal": "Zonal",
+    "Con_Provisional": "Provisional", "Con_Articulado": "Articulado",
+    "Con_Biarticulado": "Biarticulado", "Con_Padron_Dual": "Padrón dual",
+    "Con_Servicio_Especial": "Servicio especial", "Con_Taxi": "Taxi",
+}
